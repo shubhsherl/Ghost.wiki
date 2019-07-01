@@ -13,3 +13,5 @@ This wiki will guide you to setup the Ghost version which is integrated with Roc
 1. Setup Rocket Chat as instructed [here](https://rocket.chat/docs/developer-guides/quick-start/).
 2. Setup Ghost as instructed [here](https://docs.ghost.org/install/source/).
 3. Setup Ghost from Articles section in RC admin panel.
+### Install Ghost locally
+1. Follow [this](https://docs.ghost.org/install/local/), replace `ghost-cli` with `rc-ghost-cli`.

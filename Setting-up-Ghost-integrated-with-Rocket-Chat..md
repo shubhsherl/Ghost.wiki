@@ -11,6 +11,7 @@ This wiki will guide you to setup the Ghost version which is integrated with Roc
 |6| (No specific PR)| [Remove unnecessary API endpoints: PR6](https://github.com/shubhsherl/Ghost/pull/6) | [Clean Frontend: PR6](https://github.com/shubhsherl/Ghost-Admin/pull/6) |
 |7|  [Get User from token: PR6](https://github.com/shubhsherl/Rocket.Chat/pull/5)| [Redefine roles: PR7](https://github.com/shubhsherl/Ghost/pull/7) | [Redefine roles: PR7](https://github.com/shubhsherl/Ghost-Admin/pull/7) |
 |8|  (Same as above)| [New Theme: PR7](https://github.com/shubhsherl/Ghost/pull/8) | [New Theme: PR8](https://github.com/shubhsherl/Ghost-Admin/pull/8) |
+|9| [Message Action and UserInfo: PR7](https://github.com/shubhsherl/Rocket.Chat/pull/7) | [Imrovements: PR9](https://github.com/shubhsherl/Ghost/pull/9) | [Imrovements and tests: PR9](https://github.com/shubhsherl/Ghost-Admin/pull/9) |
 
 ### Themes
 |Index| Casper        | Mapache           | Fizzy  |

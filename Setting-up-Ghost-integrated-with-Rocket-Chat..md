@@ -24,5 +24,7 @@ This wiki will guide you to setup the Ghost version which is integrated with Roc
 3. Setup Ghost from Articles section in RC admin panel.
 ### Install Ghost locally
 1. Follow [this](https://docs.ghost.org/install/local/), replace `ghost-cli` with `rc-ghost-cli`.
+### Install Ghostin Production mode
+1. Follow [this](https://ghost.org/docs/install/ubuntu/), replace `ghost-cli` with `rc-ghost-cli`.
 
 NPM packages for our version of ghost [rc_ghost](https://www.npmjs.com/package/rc_ghost) and [rc-ghost-cli](https://www.npmjs.com/package/rc-ghost-cli).

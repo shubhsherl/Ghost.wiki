@@ -10,8 +10,7 @@ Contributors have a parent user, which is the one who added it. Author can not o
 
 ### Roles sync Ghost and RC.
 The admin who set-up the Ghost will be the Owner. 
-There will be an option to invite other users from RC, and assign the role. Owner and Admin can add users with all the roles, while the editor can only invite contributors.
-![](https://screenshotscdn.firefoxusercontent.com/images/e3839777-dcf8-4436-9b45-c247b3f5e4fb.png)  
+There will be an option to invite other users from RC, and assign the role. Owner and Admin can add users with all the roles, while the editor can only invite contributors.  
 Users account will be created when they click on the articles icon for the first time(if invite-only option is false). By default the user will be added as Author, irrespective of their role in RC.
 
 **Invite-only** if true, then only admin can add users from RC.

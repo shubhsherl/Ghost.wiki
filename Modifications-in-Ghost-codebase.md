@@ -3,8 +3,8 @@
 Ghost provides authentication using login/password and other Oauth methods using various sites like google, facebook, etc. We required the platform for the Rocket chat users. Therefore we modified the platform authentication methods and provided only a single way to authenticate, i.e., via Rocket chat panel. 
 [auth](https://github.com/shubhsherl/ghost/compare/d1e3205..aaeb551#diff-f0ee0ccb256bd968f3832bcbaed6460d) shows the diff of the authentication method for new users, and during setup of Ghost. `addUser` function will check the id and token and from RC API and after verifying all roles and permissions, populate the user in Ghost. 
 The API callbacks between Ghost and RC, for authentication and setup.
-![Setup](https://github.com/shubhsherl/dump-public-images/blob/master/GSoC%20demo.jpg)
-![User](https://github.com/shubhsherl/dump-public-images/blob/master/GSoC%20demo(1).jpg)
+![Setup](https://github.com/shubhsherl/dump-public-images/blob/768d43fef998623df9cdfee49ca097829ff66a75/GSoC%20demo.jpg)
+![User](https://github.com/shubhsherl/dump-public-images/blob/768d43fef998623df9cdfee49ca097829ff66a75/GSoC%20demo(1).jpg)
 
 ### Populating User
 Ghost allows to add user with email-id and sending an invitation email with a token. We modified this workflow and added two ways of adding user in Ghost:
@@ -62,14 +62,20 @@ Comment room is a discussion room with parent room as the direct room between us
 ## Ghost-Admin(Frontend)
 ### Invite User
 This [modal](https://github.com/shubhsherl/Ghost-Admin/compare/master...db60a88#diff-638cf959e97d34407de16ecef091737b) is used to invite new user from RC to Ghost. Only Owner/Admin can access this modal.
-![modal](https://github.com/shubhsherl/dump-public-images/blob/master/image.png)
+![modal](https://github.com/shubhsherl/dump-public-images/blob/5a024d2f9e7573b1c049af61cb0b47b759995b35/image.png)
 
 ### Edit/Create Post
-Some post settings added which will allow the user set announcement room name and toggle settings for 
+Some post settings added which will allow the user set announcement room name and toggle settings for announcement/collaborate/private post/private discussion.  
+![post-setting](https://github.com/shubhsherl/dump-public-images/blob/768d43fef998623df9cdfee49ca097829ff66a75/image.png)
+
 ### User
+User detail to edit user details(settings which are imported from RC are read-only).  
+![user](https://github.com/shubhsherl/dump-public-images/blob/452eb1ff5bf6c1e104babbfd9d1848829eeb595a/image.png)
 
 ### Settings
-
+Setting Page for RC related settings.  
+![setting](https://github.com/shubhsherl/dump-public-images/blob/e2271bb9cfa1aae3740e66e9e31c9b450b6292f0/image.png)
 ### 
 
 ## Ghost-Cli
+[NPM](https://www.npmjs.com/package/rc-ghost-cli) package for rc-ghost-cli which is modification version of ghost-cli. It fetched [ghost](https://www.npmjs.com/package/rc_ghost) and install ghost on your server. [Instructions](https://ghost.org/docs/install/ubuntu/) to use ghost-cli, replace ghost_cli with rc-ghost-cli. [Instructions](https://ghost.org/docs/install/local/) to install ghost locally in dev mode using npm package.

@@ -9,9 +9,10 @@ This wiki will guide you to setup the Ghost version which is integrated with Roc
 |4| (Same as above) | [Collaboration: PR4](https://github.com/shubhsherl/Ghost/pull/4) | [Collaboration: PR4](https://github.com/shubhsherl/Ghost-Admin/pull/4) |
 |5| [SyncDB: PR5](https://github.com/shubhsherl/Rocket.Chat/pull/5)| [SyncDB: PR5](https://github.com/shubhsherl/Ghost/pull/5) | [SyncDB: PR5](https://github.com/shubhsherl/Ghost-Admin/pull/5) |
 |6| (No specific PR)| [Remove unnecessary API endpoints: PR6](https://github.com/shubhsherl/Ghost/pull/6) | [Clean Frontend: PR6](https://github.com/shubhsherl/Ghost-Admin/pull/6) |
-|7|  [Get User from token: PR6](https://github.com/shubhsherl/Rocket.Chat/pull/5)| [Redefine roles: PR7](https://github.com/shubhsherl/Ghost/pull/7) | [Redefine roles: PR7](https://github.com/shubhsherl/Ghost-Admin/pull/7) |
+|7|  [Get User from token: PR6](https://github.com/shubhsherl/Rocket.Chat/pull/6)| [Redefine roles: PR7](https://github.com/shubhsherl/Ghost/pull/7) | [Redefine roles: PR7](https://github.com/shubhsherl/Ghost-Admin/pull/7) |
 |8|  (Same as above)| [New Theme: PR7](https://github.com/shubhsherl/Ghost/pull/8) | [New Theme: PR8](https://github.com/shubhsherl/Ghost-Admin/pull/8) |
-|9| [Message Action and UserInfo: PR7](https://github.com/shubhsherl/Rocket.Chat/pull/7) | [Imrovements: PR9](https://github.com/shubhsherl/Ghost/pull/9) | [Imrovements and tests: PR9](https://github.com/shubhsherl/Ghost-Admin/pull/9) |
+|9| [Message Action and UserInfo: PR7](https://github.com/shubhsherl/Rocket.Chat/pull/7) | [Improvements: PR9](https://github.com/shubhsherl/Ghost/pull/9) | [Improvements and tests: PR9](https://github.com/shubhsherl/Ghost-Admin/pull/9) |
+|10| [FINAL: PR8](https://github.com/shubhsherl/Rocket.Chat/pull/8) | [FINAL, with mongo: PR11](https://github.com/shubhsherl/Ghost/pull/11) | [FINAL with mongo: PR11](https://github.com/shubhsherl/Ghost-Admin/pull/11) |
 
 ### Themes
 |Index| Casper        | Mapache           | Fizzy  |
